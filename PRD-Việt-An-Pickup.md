@@ -9,6 +9,12 @@
 - Triển khai hệ thống mới cho App Việt An Pickup tập trung vào quy trình pickup.
 
 ## 2) Phạm vi
+**Web**
+- Tạo đơn pickup.
+- Xem danh sách đơn pickup.
+- Tracking các đơn pickup realtime.
+
+**App**
 - Đăng nhập, duy trì phiên người dùng.
 - Danh sách đơn pickup, phân loại theo trạng thái.
 - Xem chi tiết đơn pickup và cập nhật trạng thái.
