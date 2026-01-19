@@ -6,7 +6,7 @@
 | Date | 2026-01-19 |
 
 ## 1) Mục tiêu
-- Triển khai hệ thống mới cho App Việt An Pickup tập trung vào quy trình pickup.
+- Triển khai hệ thống mới cho Web + App Việt An Pickup tập trung vào quy trình pickup.
 
 ## 2) Phạm vi
 **Web**
