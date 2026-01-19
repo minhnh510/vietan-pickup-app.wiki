@@ -19,7 +19,7 @@
 - Danh sách đơn pickup, phân loại theo trạng thái.
 - Xem chi tiết đơn pickup và cập nhật trạng thái.
 - Ghi nhận ghi chú, lý do hủy, thời gian chờ.
-- Theo dõi lộ trình và lịch sử lộ trình.
+- Tính và theo dõi lộ trình và lịch sử lộ trình đơn pickup.
 - Thông báo cho nhân viên pickup.
 - Quản lý tài khoản và đăng xuất.
 
@@ -65,7 +65,7 @@
 
 ## 10. Thời gian triển khai
 - MVP: 2 tuần
-Bao gồm: đăng nhập, danh sách đơn, cập nhật đơn thủ công, chụp ảnh, GPS tracking cơ bản.
+Bao gồm: đăng nhập, danh sách đơn, cập nhật đơn thủ công, chụp ảnh, GPS tracking realtime.
 - Hoàn thiện & nghiệm thu: 1 tháng
 Bao gồm: fix bug, tối ưu hiệu năng, kiểm thử thực tế, nghiệm thu vận hành.
 
