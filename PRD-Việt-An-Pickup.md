@@ -1,9 +1,9 @@
 # PRD - App Viet An Pickup
 
-| Thuoc tinh | Gia tri |
+|  |  |
 | --- | --- |
-| Phien ban | 1.0 |
-| Ngay | 2026-01-19 |
+| Version | 1.0 |
+| Date | 2026-01-19 |
 
 ## 1) Mục tiêu
 - Triển khai hệ thống mới cho App Việt An Pickup tập trung vào quy trình pickup.
