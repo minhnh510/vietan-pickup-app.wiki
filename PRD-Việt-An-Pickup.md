@@ -22,8 +22,7 @@
 - Tính và theo dõi lộ trình và lịch sử lộ trình đơn pickup.
 - Thông báo cho nhân viên pickup.
 - Quản lý tài khoản và đăng xuất.
-
-- Quét mã hàng (barcode/QR) để:
+*Quét mã hàng (barcode/QR) để*:
  - Xem thông tin chi tiết hàng hóa.
  - Thêm Other Charge cho từng kiện hoặc đơn.
  - Upload hình ảnh kiện hàng (có DIM và không DIM).
