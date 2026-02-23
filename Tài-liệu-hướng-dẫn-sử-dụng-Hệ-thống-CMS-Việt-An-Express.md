@@ -11,7 +11,7 @@ Hệ thống phân quyền người dùng thành các vai trò chính:
 ---
 
 ## 2. Đăng nhập & Giao diện Trang chủ (Dashboard)
-- **Đăng nhập**: Truy cập đường dẫn của phần mềm, nhập **Tên đăng nhập** và **Mật khẩu**.
+- **Đăng nhập**: Truy cập đường dẫn http://cms2.vietanexpress.com/, nhập **Tên đăng nhập** và **Mật khẩu**.
 - **Trang chủ (`Home.aspx`)**: 
   - Hiển thị thống kê nhanh theo ngày (Tổng đơn, Đang chờ, Đang xử lý, Hoàn thành).
   - Khối **Thao tác nhanh** giúp truy cập nhanh vào Tạo đơn mới, Danh sách, Bản đồ hoặc Thống kê.
@@ -23,19 +23,19 @@ Hệ thống phân quyền người dùng thành các vai trò chính:
 
 ### 3.1 Tạo Pickup mới (`CreatePickup.aspx`)
 - Truy cập menu **Quản lý Pickup > Tạo Pickup mới**.
-- Nhập thông tin khách hàng (Hệ thống có hỗ trợ tự động điền Tên, Số điện thoại, Địa chỉ khi chọn khách hàng đã có trong dữ liệu).
+- Nhập thông tin khách hàng (Hệ thống có hỗ trợ tự động điền Tên, Số điện thoại, Địa chỉ khi chọn khách hàng đã có trong kho dữ liệu).
 - Chọn **Thời gian lấy hàng**.
 - Nhập thông tin hàng hóa (Số kiện, Trọng lượng sơ bộ). 
-  - *Lưu ý*: Có thể chọn cảnh báo quá tải (vd: Xe máy không chở quá 40kg).
-- Ghi chú thêm (nếu có) và nhấn **Lưu yêu cầu**.
+  - *Lưu ý*: Hệ thống có cảnh báo quá tải (vd: Xe máy không chở quá 40kg).
+- Ghi chú thêm (nếu có) và nhấn **Tạo yêu cầu**.
 
 ### 3.2 Danh sách Pickup (`ListPickup.aspx`)
 - Truy cập menu **Quản lý Pickup > Danh sách Pickup**.
 - Tại đây, bạn có thể:
   - **Lọc và tìm kiếm**: Theo khoảng thời gian, theo Mã đơn, Tên khách hàng hoặc Địa chỉ.
   - **Phân công**: Nếu bạn có quyền, cột "Phân công" cho phép bạn chỉ định Nhân viên Pickup cụ thể cho từng đơn hàng (Chỉ định được khi đơn đang ở trạng thái *Pending*).
-  - **Thao tác**: Sửa đơn, Hủy đơn hoặc Đánh dấu hoàn thành.
-  - **Xem hình ảnh**: Nhấp vào hình thu nhỏ để xem album ảnh thực tế do nhân viên Pickup chụp tại hiện trường.
+  - **Thao tác**: Hủy đơn hoặc Đánh dấu hoàn thành.
+  - **Xem hình ảnh**: Nhấp vào hình thu nhỏ để xem album ảnh thực tế do nhân viên Pickup chụp tại chỗ.
 
 ---
 
@@ -73,10 +73,10 @@ Hệ thống phân quyền người dùng thành các vai trò chính:
 ---
 
 ## 6. Trải nghiệm nâng cao (UX/UI) trên Di động
-- **Thiết kế thân thiện (Responsive)**: Phần mềm tương thích 100% khi sử dụng trên Smartphone hay Máy tính bảng.
+- **Thiết kế thân thiện (Responsive)**: Phần mềm tương thích 100% khi sử dụng trên Mobile hay Máy tính bảng.
   - Menu (Sidebar) ở chế độ thu gọn, linh hoạt chuyển đổi ở góc màn hình.
   - Giao diện dạng thẻ (Card) chia rõ ràng nội dung, dễ đọc.
-  - **Tuyệt đối không vỡ bảng**: Tất cả các bảng dữ liệu (Danh sách Pickup, Thống kê, Danh sách User) đều được thiết kế để có thể **vuốt cuộn ngang** độc lập, thông báo và dropdown cũng sẽ tự động thu hẹp nhằm tối ưu diện tích trên màn hình điện thoại.
+  - Tất cả các bảng dữ liệu (Danh sách Pickup, Thống kê, Danh sách User) đều được thiết kế để có thể **vuốt cuộn ngang** độc lập, thông báo và dropdown cũng sẽ tự động thu hẹp nhằm tối ưu diện tích trên màn hình điện thoại.
 
 ---
-*Mọi thắc mắc kỹ thuật hoặc yếu cầu hỗ trợ bổ sung, vui lòng liên hệ Bộ phận Kỹ thuật.*
+*Mọi thắc mắc kỹ thuật hoặc yếu cầu hỗ trợ bổ sung, vui lòng liên hệ Bộ phận Kỹ thuật XMT Solutions.*
