@@ -1,7 +1,7 @@
 ## MỤC LỤC
 1. [Giới thiệu](#giới-thiệu)
 2. [Đăng nhập](#đăng-nhập)
-3. [Hướng dẫn cho Admin/Sales](#hướng-dẫn-cho-nhân-viên-sales)
+3. [Hướng dẫn cho Sales](#hướng-dẫn-cho-nhân-viên-sales)
 4. [Hướng dẫn cho Nhân viên Giao nhận](#hướng-dẫn-cho-nhân-viên-giao-nhận)
 5. [Các tính năng chung](#các-tính-năng-chung)
 6. [Xử lý sự cố](#xử-lý-sự-cố)
