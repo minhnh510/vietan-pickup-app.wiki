@@ -26,7 +26,7 @@
 - Mở ứng dụng **VietAn Pickup** 
 
 ### Bước 2: Nhập thông tin đăng nhập
-- **Email**: Nhập email đã được cấp bởi quản trị viên
+- **Tài khoản**: Nhập tài khoản đã được cấp bởi quản trị viên
 - **Mật khẩu**: Nhập mật khẩu của bạn
 - Nhấn nút **"Tiếp tục"** để đăng nhập
 
@@ -136,7 +136,6 @@
    - Họ tên
    - Số điện thoại
    - Địa chỉ
-   - Email
    - Thông tin công ty
    - Chi nhánh
    - Mã nhân viên
@@ -202,7 +201,6 @@
   - **"Khi sử dụng"**: Đủ để tracking khi app đang mở hoặc đang điều hướng (giống Google Maps)
   - **"Luôn luôn"**: Cho phép tracking ngay cả khi app ở background hoặc màn hình bị khóa
 - **Độ chính xác**: GPS có độ chính xác ≤15m
-- **Lọc khoảng cách**: Hệ thống chỉ ghi nhận di chuyển từ 0.5m - 2km (giống Strava)
 
 ---
 
@@ -303,11 +301,7 @@
   - Có cập nhật về đơn hàng
   - Quãng đường di chuyển được cập nhật
 
-### 3. Tối ưu lộ trình
-- Hệ thống có thể tự động sắp xếp đơn hàng theo khoảng cách
-- Hiển thị khoảng cách từ vị trí hiện tại đến địa chỉ đơn hàng
-
-### 4. Đa ngôn ngữ
+### 3. Đa ngôn ngữ
 - Hỗ trợ Tiếng Việt và English
 - Đổi ngôn ngữ trong màn hình Tài khoản
 
@@ -385,8 +379,8 @@ Nếu gặp vấn đề không thể tự xử lý, vui lòng liên hệ:
 
 ---
 
-**Phiên bản tài liệu**: 1.0.4  
-**Ngày cập nhật**: 2025  
+**Phiên bản tài liệu**: 1.0.0
+**Ngày cập nhật**: 02/2026
 **Tác giả**: XMT Solutions Development Team
 
 
