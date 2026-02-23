@@ -1,5 +1,3 @@
-# Tài liệu Hướng dẫn sử dụng Hệ thống CMS Việt An Express
-
 Chào mừng bạn đến với **Hệ thống Quản lý Vận chuyển & Lấy hàng (Pickup)** của Việt An Express. Tài liệu này cung cấp hướng dẫn chi tiết cách sử dụng các chức năng trên phiên bản Web (CMS) dành cho Quản lý, Điều phối viên và Nhân viên.
 
 ---
