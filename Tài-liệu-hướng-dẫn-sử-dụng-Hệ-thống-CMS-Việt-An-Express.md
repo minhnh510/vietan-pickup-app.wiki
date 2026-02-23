@@ -79,4 +79,9 @@ Hệ thống phân quyền người dùng thành các vai trò chính:
   - Tất cả các bảng dữ liệu (Danh sách Pickup, Thống kê, Danh sách User) đều được thiết kế để có thể **vuốt cuộn ngang** độc lập, thông báo và dropdown cũng sẽ tự động thu hẹp nhằm tối ưu diện tích trên màn hình điện thoại.
 
 ---
+
+## 7. Các tính năng mở rộng & Tích hợp (Dự kiến)
+- **TODO: API Order Pickup** - Hỗ trợ tích hợp đẩy đơn tự động từ hệ thống bên ngoài.
+
+---
 *Mọi thắc mắc kỹ thuật hoặc yếu cầu hỗ trợ bổ sung, vui lòng liên hệ Bộ phận Kỹ thuật XMT Solutions.*
