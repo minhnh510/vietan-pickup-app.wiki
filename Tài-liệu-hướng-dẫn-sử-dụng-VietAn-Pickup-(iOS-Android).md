@@ -21,7 +21,7 @@
 ## ĐĂNG NHẬP
 
 ### Bước 1: Mở ứng dụng
-- Tải ứng dụng thông qua Apple TestFlight: **https://testflight.apple.com/join/gEmY1V1N**
+- Tải ứng dụng thông qua Apple TestFlight: **https://testflight.apple.com/join/gEmY1V1N** hoặc Android App Distribution: **https://appdistribution.firebase.dev/i/0458ed03f799b7e3**
 - Mở ứng dụng **VietAn Pickup** 
 
 ### Bước 2: Nhập thông tin đăng nhập
